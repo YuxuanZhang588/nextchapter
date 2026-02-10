@@ -1,0 +1,27 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+.pnpm-store/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Logs
+*.log
+
+# Env
+.env
+.env.*
+
+# Editor
+.vscode/
+.idea/
+
+# Build outputs (customize per engine)
+dist/
+build/
