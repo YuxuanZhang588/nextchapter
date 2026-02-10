@@ -1,0 +1,10 @@
+[project]
+name = "nextchapter-text-prototype"
+version = "0.1.0"
+description = "Text-first vertical slice prototype for nextchapter"
+requires-python = ">=3.10"
+
+dependencies = []
+
+[project.scripts]
+nextchapter = "nextchapter.main:main"

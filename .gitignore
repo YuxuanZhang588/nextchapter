@@ -25,3 +25,6 @@ __pycache__/
 # Build outputs (customize per engine)
 dist/
 build/
+
+# Prototype runs / artifacts
+backend/text_prototype/runs/
