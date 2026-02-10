@@ -8,3 +8,4 @@ dependencies = []
 
 [project.scripts]
 nextchapter = "nextchapter.main:main"
+nextchapter-replay = "nextchapter.replay:main"

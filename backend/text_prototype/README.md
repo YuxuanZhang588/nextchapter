@@ -12,3 +12,9 @@ What you get:
 - One quest with 2+ viable solutions
 - One agent companion that proposes plans and reacts
 - Event-sourced log (`runs/<run_id>/events.jsonl`) + snapshot (`state.json`)
+
+Replay/inspect a run:
+
+```bash
+python3 -m nextchapter.replay runs/<run_id>/events.jsonl --diff
+```
